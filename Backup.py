@@ -4,6 +4,7 @@ import requests # type: ignore #pip install requests
 import os
 import csv
 import re
+import pandas as pd 
 from datetime import date
 
 
